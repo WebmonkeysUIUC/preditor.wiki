@@ -1,3 +1,3 @@
 Welcome to the preditor wiki!
 
-Please see [README.md](README.md) to get started.
+Please see [the README](https://github.com/WebmonkeysUIUC/preditor/blob/master/README.md) to get started.
